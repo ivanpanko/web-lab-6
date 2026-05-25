@@ -1,0 +1,163 @@
+.page-body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #2c3e50;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.site-header {
+    background-color: #1a252f;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 4px solid #3498db;
+}
+
+.header-title {
+    margin: 0;
+    font-size: 2.5em;
+    letter-spacing: 1px;
+}
+
+.nav-menu {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.nav-link {
+    color: #2c3e50;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    background-color: #3498db;
+    color: #ffffff;
+}
+
+.main-content {
+    max-width: 850px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+aside {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    border-left: 4px solid #3498db;
+}
+
+aside ul {
+    list-style: none;
+    padding: 0;
+}
+
+aside a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: bold;
+    line-height: 2;
+}
+
+aside a:hover {
+    color: #2980b9;
+    text-decoration: underline;
+}
+
+.article-card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    border: 1px solid #e1e8ed;
+    transition: 0.3s;
+}
+
+.article-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.article-card img {
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.article-card h2 {
+    margin-top: 0;
+    color: #1a252f;
+}
+
+.form-input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    border: 2px solid #e1e8ed;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 1em;
+    transition: 0.3s;
+}
+
+.form-input:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+.radio-label {
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1em;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: #3498db;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+}
+
+.btn-reset {
+    background-color: #ecf0f1;
+    color: #7f8c8d;
+    margin-left: 10px;
+}
+
+.btn-reset:hover {
+    background-color: #bdc3c7;
+    color: #2c3e50;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 20px;
+    color: #7f8c8d;
+    margin-top: 40px;
+    font-size: 0.9em;
+}

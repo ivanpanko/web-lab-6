@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Монтаж відео та графічний дизайн</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-body">
+
+<header class="site-header">
+    <h1 class="header-title">Монтаж відео та графічний дизайн</h1>
+    <p>Огляд популярних програм для створення контенту</p>
+</header>
+
+<nav class="nav-menu">
+    <a class="nav-link" href="index.html">Головна</a>
+    <a class="nav-link" href="login.html">Вхід</a>
+    <a class="nav-link" href="register.html">Реєстрація</a>
+    <a class="nav-link" href="feedback.html">Зворотній зв'язок</a>
+</nav>
+
+<main class="main-content">
+    <aside>
+        <h3>Список статей</h3>
+        <ul>
+            <li><a href="#a1">Premiere Pro</a></li>
+            <li><a href="#a2">DaVinci Resolve</a></li>
+            <li><a href="#a3">Photoshop</a></li>
+            <li><a href="#a4">CapCut</a></li>
+        </ul>
+    </aside>
+
+    <section>
+        <article id="a1" class="article-card">
+            <h2>Adobe Premiere Pro</h2>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Adobe_Premiere_Pro_CC_icon.svg/960px-Adobe_Premiere_Pro_CC_icon.svg.png" alt="Premiere Pro" width="120" height="120">
+            <p>Adobe Premiere Pro — це одна з найпопулярніших програм для професійного монтажу відео.</p>
+            <a href="https://www.adobe.com/products/premiere.html">Детальніше</a>
+        </article>
+
+        <article id="a2" class="article-card">
+            <h2>DaVinci Resolve</h2>
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/067/941/730/small_2x/davinci-resolve-logo-davinci-resolve-icon-transparent-background-free-png.png" alt="DaVinci Resolve" width="120" height="120">
+            <p>DaVinci Resolve — це потужна програма для монтажу відео та кольорокорекції.</p>
+            <a href="https://www.blackmagicdesign.com/products/davinciresolve">Детальніше</a>
+        </article>
+
+        <article id="a3" class="article-card">
+            <h2>Adobe Photoshop</h2>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/960px-Adobe_Photoshop_CC_icon.svg.png" alt="Photoshop" width="120" height="120">
+            <p>Adobe Photoshop — це одна з найвідоміших програм для обробки зображень.</p>
+            <a href="https://www.adobe.com/products/photoshop.html">Детальніше</a>
+        </article>
+
+        <article id="a4" class="article-card">
+            <h2>CapCut</h2>
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/067/065/640/small_2x/capcut-logo-square-rounded-capcut-logo-capcut-logo-free-download-free-png.png" alt="CapCut" width="120" height="120">
+            <p>CapCut — це проста і зручна програма для монтажу відео, яка підходить для початківців.</p>
+            <a href="https://www.capcut.com/">Детальніше</a>
+        </article>
+    </section>
+
+    <section>
+        <h2 style="border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 40px;">Практичні Завдання</h2>
+
+        <article class="article-card">
+            <h2>Завдання 2: Форма пошуку предмета</h2>
+            <p>Доступні предмети: <em>Premiere, Resolve, Photoshop, Capcut</em></p>
+            <input type="text" id="item-search" class="form-input" placeholder="Введіть назву програми">
+            <button id="btn-item-search" class="btn btn-primary">Шукати</button>
+            <div id="item-result" style="margin-top: 15px;"></div>
+        </article>
+
+        <article class="article-card">
+            <h2>Завдання 3: Пошук області за номером авто</h2>
+            <input type="text" id="plate-input" class="form-input" placeholder="Наприклад: AO1234KO">
+            <button id="btn-plate-search" class="btn btn-primary">Знайти область</button>
+            <p id="plate-result" style="font-weight: bold; margin-top: 15px; color: #3498db;"></p>
+        </article>
+
+        <article class="article-card">
+            <h2>Завдання 4: Форма доставки</h2>
+            <label>Вартість товару (грн):</label>
+            <input type="number" id="del-price" class="form-input" min="0">
+            
+            <label>Маса товару (кг):</label>
+            <input type="number" id="del-weight" class="form-input" min="0" step="0.1">
+            
+            <input type="checkbox" id="del-insurance"> 
+            <label for="del-insurance" class="radio-label">Застрахувати товар (+2% від вартості)</label><br><br>
+            
+            <button id="btn-calc-del" class="btn btn-primary">Розрахувати доставку</button>
+            <p id="del-result" style="font-weight: bold; margin-top: 15px; color: #2ecc71; font-size: 1.2em;"></p>
+        </article>
+
+        <article class="article-card">
+            <h2>Завдання 5: Тренажер арифметичних операцій</h2>
+            <div style="font-size: 1.2em; margin-bottom: 15px;">
+                First number: <span id="math-num1" style="font-weight:bold; border: 1px solid #ccc; padding: 2px 10px;"></span><br>
+                Operation: <strong>+</strong><br>
+                Second number: <span id="math-num2" style="font-weight:bold; border: 1px solid #ccc; padding: 2px 10px;"></span>
+            </div>
+            
+            <label>Your answer:</label>
+            <input type="number" id="math-answer" class="form-input" style="width: 200px; display: block;">
+            
+            <button id="btn-math-check" class="btn btn-primary">Check</button>
+            <p style="font-size: 1.2em; margin-top: 15px;">Result: <span id="math-result" style="font-weight:bold;"></span></p>
+        </article>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Монтаж та дизайн</p>
+</footer>
+    <script src="Завдання2_5.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Зворотній зв'язок - Монтаж відео</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-body">
+
+<header class="site-header">
+    <h1 class="header-title">Монтаж відео та графічний дизайн</h1>
+</header>
+
+<nav class="nav-menu">
+    <a class="nav-link" href="index.html">Головна</a>
+    <a class="nav-link" href="login.html">Вхід</a>
+    <a class="nav-link" href="register.html">Реєстрація</a>
+    <a class="nav-link" href="feedback.html">Зворотній зв'язок</a>
+</nav>
+
+<main class="main-content">
+    <h2>Зворотній зв'язок</h2>
+    <form action="#">
+        <label>Ім'я:</label>
+        <input type="text" name="first_name" class="form-input">
+        
+        <label>Прізвище:</label>
+        <input type="text" name="last_name" class="form-input">
+        
+        <label>Електронна пошта:</label>
+        <input type="email" name="email" class="form-input">
+        
+        <label>Номер телефону:</label>
+        <input type="tel" name="phone" class="form-input">
+        
+        <label>Текст повідомлення:</label>
+        <textarea name="message" rows="5" class="form-input"></textarea>
+        
+        <p>Як з вами зв'язатися?</p>
+        <input type="radio" name="contact" value="phone" id="c_phone"> 
+        <label for="c_phone" class="radio-label">Телефон</label>
+        <input type="radio" name="contact" value="email" id="c_email"> 
+        <label for="c_email" class="radio-label">Електронна пошта</label><br><br>
+        
+        <label>Тип повідомлення:</label>
+        <select name="message_type" class="form-input">
+            <option value="question">Питання</option>
+            <option value="wish">Побажання</option>
+            <option value="complaint">Скарга</option>
+        </select>
+        
+        <label>Додати файл з зображенням:</label><br>
+        <input type="file" name="image_file" accept="image/*" class="form-input"><br>
+        
+        <button type="submit" class="btn btn-primary">Відправити</button>
+    </form>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Монтаж та дизайн</p>
+</footer>
+
+</body>
+</html>
